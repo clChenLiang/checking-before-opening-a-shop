@@ -1,0 +1,4 @@
+interface:
+  display_name: "开店先算账"
+  short_description: "计算保本日销、分析位置证据、匹配历史同坑店铺并生成分享卡"
+  default_prompt: "使用 $checking-before-opening-a-shop 体检我的开店计划，算出保本日销并生成六张结果卡。"
